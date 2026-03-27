@@ -24,7 +24,7 @@
 import {dirname, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-import checker from 'license-checker';
+import checker from 'license-checker-evergreen';
 import spdxSatisfies from 'spdx-satisfies';
 
 /**
